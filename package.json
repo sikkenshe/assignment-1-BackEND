@@ -1,0 +1,14 @@
+
+{
+  "name": "assignment1-movies",
+  "version": "1.0.0",
+  "description": "Movies REST API using pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Bekkazy Bekarys",
+  "license": "ISC"
+}
